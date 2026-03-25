@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Chen",
+    "email": "alice@example.com",
+    "team": "backend"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "team": "frontend"
+  },
+  {
+    "id": 1,
+    "name": "Alice Chen",
+    "email": "alice@example.com",
+    "team": "backend"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "team": "frontend"
+  },
+  {
+    "id": 1,
+    "name": "Alice Chen",
+    "email": "alice@example.com",
+    "team": "backend"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "team": "frontend"
+  }
+]

@@ -1,0 +1,11 @@
+[project]
+name = "devtrack"
+version = "0.1.0"
+description = "A backend API for tracking engineering issues"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.0",
+]
+
+[tool.uv]
+dev-dependencies = []
